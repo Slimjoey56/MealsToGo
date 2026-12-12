@@ -24,14 +24,15 @@ python -m unittest discover -s python_cli -p "test_*.py" -v
 
 | Python concept | Where it is used |
 |---|---|
-| Dictionaries | The menu stores item names, prices and categories; the basket stores item quantities |
+| Dictionaries | The menu maps numbers to `MenuItem` objects; the basket maps numbers to quantities; the main menu maps options to handler functions |
 | Lists / iteration | Menu and basket entries are iterated to display the order |
-| Classes and objects | `Restaurant` manages the menu and basket; `MenuItem` represents a menu item |
+| Classes and objects | `Restaurant` manages the menu and basket; `MenuItem` is a frozen dataclass |
+| Exact money arithmetic | Prices use `Decimal` rather than `float`, so totals never show rounding errors |
 | Functions | Menu display, basket display, checkout, input validation and application loop |
 | Parameters | Methods and functions accept item IDs, quantities and restaurant data |
 | Data structures | A dictionary-based basket supports adding, counting and removing items |
 | Error handling | Invalid menu selections and quantities are handled without crashing |
-| Unit testing | `unittest` checks basket operations, totals and input constraints |
+| Unit testing | `unittest` checks basket operations, totals, formatting and input retries (with `unittest.mock`) |
 
 ## Features
 

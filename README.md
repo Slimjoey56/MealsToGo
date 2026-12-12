@@ -30,10 +30,10 @@ python -m unittest discover -s python_cli -p "test_*.py" -v
 
 | Component | Responsibility |
 |---|---|
-| `MenuItem` (dataclass) | One menu entry: name, price and category |
+| `MenuItem` (frozen dataclass) | One menu entry: name, `Decimal` price and category |
 | `Restaurant` | Holds the menu and basket: `add_to_cart`, `remove_from_cart`, `subtotal`, `item_count`, `clear_cart` |
 | `show_menu`, `show_cart`, `checkout`, `read_quantity` | Terminal display and input handling |
-| `run_app` | Main menu loop |
+| `run_app` | Main loop, which uses a dispatch table to map options to handler functions |
 
 Separating the business logic (`Restaurant`) from input and output means the basket logic can be tested without simulating keyboard input. See [`python_cli/README.md`](python_cli/README.md) for more detail.
 
