@@ -8,7 +8,7 @@ MENU = {
     "2": {"name": "Fried Rice", "price": 48.00, "category": "Main"},
     "3": {"name": "Waakye", "price": 40.00, "category": "Main"},
     "4": {"name": "Chicken Sandwich", "price": 35.00, "category": "Quick Bites"},
-    "5": {"name": " kelewele", "price": 20.00, "category": "Sides"},
+    "5": {"name": "Kelewele", "price": 20.00, "category": "Sides"},
     "6": {"name": "Fresh Sobolo", "price": 12.00, "category": "Drinks"},
     "7": {"name": "Mango Juice", "price": 15.00, "category": "Drinks"},
 }
