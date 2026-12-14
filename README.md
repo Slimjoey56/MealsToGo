@@ -41,11 +41,12 @@ Separating the business logic (`Restaurant`) from input and output means the bas
 
 ```text
 MealsToGo/
-├── python_cli/        # the ordering app and its tests
-└── App.js, app.json   # Expo (React Native) starter for a planned mobile version
+├── README.md
+└── python_cli/
+    ├── main.py        # the ordering app
+    ├── test_main.py   # unit tests
+    └── README.md      # design notes
 ```
-
-The Expo files are an unmodified starter template, kept for a planned mobile version of the app.
 
 ## Note
 
